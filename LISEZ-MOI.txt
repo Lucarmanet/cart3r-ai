@@ -1,0 +1,18 @@
+CART3R AI — Version 1.0, prototype PWA
+
+INSTALLATION SUR IPHONE
+1. Décompresser l'archive dans Fichiers.
+2. Publier les fichiers du dossier (index.html, app.js, worker.js, sw.js, manifest.webmanifest et les deux icônes) à la racine d'un hébergement statique HTTPS que vous contrôlez. Exemple : créer un dépôt public GitHub, ajouter les fichiers, puis Settings > Pages > Deploy from a branch > main / (root). Ne jamais mettre de clé API ou de conversations dans le dépôt.
+3. Ouvrir l'URL HTTPS publiée dans Safari, puis Partager > Sur l'écran d'accueil, activer Ouvrir comme app web si proposé, et Ajouter.
+4. Dans CART3R, ouvrir Réglages, choisir le modèle léger SmolLM2, puis Charger le modèle. Préférer le Wi-Fi et garder l'app ouverte. Pour le français, essayer Qwen si la mémoire le permet.
+5. En mode serveur, saisir une URL HTTPS complète /v1/chat/completions, le nom du modèle et si nécessaire la clé. Le serveur doit accepter les requêtes CORS de votre site. Aucun serveur n'est fourni.
+
+LIMITES
+Ce projet n'est ni une application IPA signée ni une application publiée. Le modèle local et son moteur sont téléchargés depuis Hugging Face et jsDelivr au premier chargement. Les poids ne sont pas inclus. Le cache du navigateur peut être purgé par iOS ; la génération hors ligne n'est pas garantie. Les petits modèles peuvent être lents, se tromper ou manquer de mémoire. Les modèles et serveurs gardent leur propre comportement et leurs conditions d'utilisation. Aucun contrôle universel de leurs réponses n'est garanti. Le contexte est limité aux 12 derniers messages et à l'instruction de personnalité. Les réponses sont affichées en texte brut. L'historique est enregistré dans le stockage local du navigateur, sans chiffrement applicatif. La clé API n'est pas enregistrée par le code ; le serveur reçoit les messages en mode distant. L'application n'exécute pas de commandes système. Les sorties ne sont pas vérifiées automatiquement. Code JavaScript vérifié syntaxiquement, pas de test réel sur iPhone ni de téléchargement du modèle effectué dans l'environnement de création.
+
+Sources et documentation :
+https://huggingface.co/docs/transformers.js/pipelines
+https://huggingface.co/onnx-community/SmolLM2-135M-Instruct-ONNX-MHA
+https://huggingface.co/onnx-community/Qwen2.5-0.5B-Instruct-ONNX-MHA
+https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+https://support.apple.com/guide/iphone/bookmark-a-website-iph42ab2f3a7/ios
